@@ -24,3 +24,5 @@ iffse/pay-respects: v0.8.8 # github-releases
 sysdig: 1.22.6
 rtk-ai/rtk: v1.1.0 # github-releases
 sigstore/cosign: v3.1.4 # github-releases
+anchore/syft: v1.57.2 # github-releases
+anchore/grype: v0.122.1 # github-releases
