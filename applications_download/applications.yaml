@@ -332,3 +332,29 @@ sigstore/cosign:
   version-command:
     - cosign
     - version
+anchore/syft:
+  description: Syft is a CLI tool for generating an SBOM for container images and filesystems
+  type: tar
+  get-file-name: syft_{short_version}_linux_amd64.tar.gz
+  tar-file-name: syft
+  to-file-name: syft
+  finish-commands:
+    - - chmod
+      - +x
+      - syft
+  version-command:
+    - syft
+    - version
+anchore/grype:
+  description: Grype is a vulnerability scanner for container images and filesystems
+  type: tar
+  get-file-name: grype_{short_version}_linux_amd64.tar.gz
+  tar-file-name: grype
+  to-file-name: grype
+  finish-commands:
+    - - chmod
+      - +x
+      - grype
+  version-command:
+    - grype
+    - version
