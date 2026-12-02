@@ -9,7 +9,7 @@ kubernetes/kubernetes: v1.37.2 # github-releases
 mozilla/sops: v3.13.3 # github-releases
 aquasecurity/trivy: v0.76.2 # github-releases
 gopasspw/gopass: v1.17.5 # github-releases
-JOSM/josm: 19613-tested # github-releases
+JOSM/josm: 19700-tested # github-releases
 hadolint/hadolint: v2.15.1 # github-releases
 koalaman/shellcheck: v0.11.0 # github-releases
 transifex/cli: v1.6.17 # github-releases
