@@ -15,7 +15,7 @@ koalaman/shellcheck: v0.11.0 # github-releases
 transifex/cli: v1.6.17 # github-releases
 cli/cli: v2.106.0 # github-releases
 Azure/kubelogin: v0.2.22 # github-releases
-google/google-java-format: v1.37.0 # github-releases
+google/google-java-format: v2.0.0 # github-releases
 rclone/rclone: v1.76.0 # github-releases
 docker/compose: v5.8.0 # github-releases
 kubescape/kubescape: v4.0.21 # github-releases
