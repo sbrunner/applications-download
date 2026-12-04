@@ -66,9 +66,10 @@ The `applications-versions.yaml` file is a map of applications and their version
 Add in your Renovate configuration:
 
 ```json5
-  regexManagers: [
+  customManagers: [
     {
-      fileMatch: ['^applications-versions.yaml$'],
+      customType: 'regex',
+      managerFilePatterns: ['/^applications-versions.yaml$/'],
       matchStrings: [
         '(?<depName>[^\\s]+): (?<currentValue>[^\\s]+) # (?<datasource>[^\\s]+)',
       ],
