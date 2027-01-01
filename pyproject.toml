@@ -1,6 +1,6 @@
 [tool.ruff]
 line-length = 110
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = []
@@ -20,7 +20,7 @@ convention = "numpy"
 version = "0.0.0"
 
 [tool.poetry.dependencies]
-python = ">=3.10,<4.0"
+python = ">=3.11,<4.0"
 requests = "2.33.0"
 PyYAML = "6.0.3"
 "ruamel.yaml" = "0.19.1"
@@ -29,13 +29,13 @@ typing-extensions = "4.16.0"
 #jsonschema-validator  = "0.1.0"
 
 [tool.poetry.group.dev.dependencies]
-prospector = { version = "1.20.1", extras = ["with-bandit", "with-mypy", "with-pyroma", "with_ruff", "with_pyroma"] }
+prospector = { version = "1.21.0", extras = ["with-bandit", "with-mypy", "with-pyroma", "with_ruff", "with_pyroma"] }
 prospector-profile-duplicated = "1.12.0"
 prospector-profile-utils = "1.27.0"
 types-requests = "2.33.0.20261030"
 types-pyyaml = "6.0.12.20261223"
-ruff = "0.17.6"
-pylint = "4.1.4"
+ruff = "0.17.8"
+pylint = "4.2.1"
 
 [tool.poetry-dynamic-versioning]
 enable = true
@@ -71,7 +71,6 @@ classifiers = [
     'Operating System :: OS Independent',
     'Programming Language :: Python',
     'Programming Language :: Python :: 3',
-    'Programming Language :: Python :: 3.10',
     'Programming Language :: Python :: 3.11',
     'Programming Language :: Python :: 3.12',
     'Programming Language :: Python :: 3.13',
@@ -84,7 +83,7 @@ include = [
     "applications_download/*.json",
     "applications_download/*.yaml",
 ]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = ["requests<3,>=2", "PyYAML<7,>=6", "ruamel.yaml<1,>=0", "jsonschema-validator-new<1,>=0", "typing-extensions<5,>=4"]
 
 [project.urls]
